@@ -44,7 +44,7 @@ body {
 .cover {
   position: relative; min-height: 100vh; min-height: 100svh;
   display: flex; align-items: flex-end;
-  background: #222 url("../img/folsom-field.jpg") center 40% / cover no-repeat;
+  background: #222 url("../img/cover.jpg") 72% 30% / cover no-repeat; /* keeps Sanders in frame on narrow screens */
   color: #fff;
 }
 .cover::before {
