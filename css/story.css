@@ -44,12 +44,17 @@ body {
 .cover {
   position: relative; min-height: 100vh; min-height: 100svh;
   display: flex; align-items: flex-end;
-  background: #222 url("../img/cover.jpg") 72% 30% / cover no-repeat; /* keeps Sanders in frame on narrow screens */
+  background: #222 url("../img/cover.jpg") 69% 50% / cover no-repeat; /* keeps Sanders in frame on narrow screens */
   color: #fff;
 }
 .cover::before {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,.82) 0%, rgba(0,0,0,.45) 40%, rgba(0,0,0,.08) 75%);
+  background:
+    linear-gradient(to right, rgba(0,0,0,.55) 0%, rgba(0,0,0,.3) 45%, rgba(0,0,0,0) 65%),
+    linear-gradient(to top, rgba(0,0,0,.85) 0%, rgba(0,0,0,.5) 40%, rgba(0,0,0,.1) 75%);
+}
+@media (max-width: 899px) {
+  .cover::before { background: linear-gradient(to top, rgba(0,0,0,.9) 0%, rgba(0,0,0,.7) 50%, rgba(0,0,0,.15) 85%); }
 }
 .cover-text {
   position: relative; max-width: 900px;
