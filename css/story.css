@@ -189,6 +189,18 @@ figcaption {
 }
 .sc-dots button.active { background: var(--gold-dark); transform: scale(1.25); }
 
+/* ---------- Sources ---------- */
+.sources { margin-top: 112px; padding-top: 40px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 16px; line-height: 1.55; }
+.sources h2 { font-size: 28px !important; margin-bottom: 8px !important; }
+.sources h3 {
+  margin: 28px 0 8px; font-size: 13px; font-weight: 800;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--gold-dark);
+}
+.sources ul { list-style: none; padding-left: 0; margin: 0; }
+.sources li { margin-bottom: 8px; color: var(--muted); }
+.sources a { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.sources a:hover { color: var(--gold-dark); }
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: 120px; padding: 48px 24px 64px; background: #000; color: rgba(255,255,255,.8);
